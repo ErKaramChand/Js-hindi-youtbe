@@ -58,5 +58,30 @@ const user = [
 // console.log(Object.values(tinderUser))
 // console.log(Object.entries(tinderUser))
 
-console.log(tinderUser.hasOwnProperty('id'))
-console.log(tinderUser.hasOwnProperty('isLoggedIn'))
+// console.log(tinderUser.hasOwnProperty('id'))
+// console.log(tinderUser.hasOwnProperty('isLoggedIn'))
+
+
+const course = {
+    courseName: "js in hindi",
+    price:"999",
+    courseInstructor: "Karam Chand"
+}
+//course.courseInstructor
+
+//de-structure
+const {courseInstructor: instructor} = course
+console.log(instructor)
+
+// Json API
+// like object but there is no name of it and in json both key and value in string format but not all value like int ,boolean is not in come in string
+{
+    "name": "Karma",
+    "email": "Karam@google.com",
+    "salary": "1000000000"
+}
+
+[
+    {},
+    {}
+]
